@@ -1,7 +1,7 @@
 Funkcija ima dva parametra. Prvi je sam kod u vidu binarnog osmobitnog broja u kome setovani bit uključuje dati LED kanal. Duration je vrednost koja ukazuje koliko taktova će funkcija „zakočiti“ izvršavanje programa, kako bi se u nekim aplikacijama podesilo trajanje sijanja LED izlaza.
 
 Signali setLED(buffer, duration):
-
+![setLED(buffer, duration)](https://www.magazinmehatronika.com/wp-content/uploads/2020/04/setLED.png)
 
 
 
