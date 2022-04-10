@@ -1,6 +1,6 @@
 Ova funkcija prebacuje TLC5916 u normalni režim rada u kome se pozivanjem funckije setLED(code) kontroliše koji od 8 kanala je upaljen, a koji ugašen.
 
-`void SetToNormalMode (void)
+void SetToNormalMode (void)
 {
     P1OUT &= ~BIT5;                                     // CLK to Low
 
@@ -45,4 +45,4 @@ Ova funkcija prebacuje TLC5916 u normalni režim rada u kome se pozivanjem funck
        P1OUT ^= BIT5;                                 // CLK
         __delay_cycles(30);
         P1OUT ^= BIT5;
-        __delay_cycles(30);}`
+        __delay_cycles(30);}
