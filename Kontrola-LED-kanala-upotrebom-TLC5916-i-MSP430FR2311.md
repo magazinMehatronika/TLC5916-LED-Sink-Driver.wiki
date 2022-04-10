@@ -1,5 +1,3 @@
-Kontrola LED kanala upotrebom TLC5916 i MSP430FR2311
-
 Interesatno rešenje kontrole intenziteta sijanja 8 LED kanala dato je u ovom primeru. Kao osnova korišćeno je TI TLC5916 kolo, 8-kanalni LED sink drajver konstantne struje u rasponu od 3 do 120 mA po kanalu.
 
 TKC5916 pretvara serijsku komandu preko sdi protokola u paralelnu komadu kojom se upravlja svakim od 8 LED kanala. Struje po kanalu su iste i nije moguće menjati intenzitet svake od struja, već se to radi za sve kanale odjednom. Moguće je samo svaki kanal paliti i gasiti.
