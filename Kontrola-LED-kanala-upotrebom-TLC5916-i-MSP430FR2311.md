@@ -3,7 +3,7 @@ Prilikom pisanja programa pazilo se na modularnost i lakoću korišćenja u budu
 
 Interapt rutina je pisana za port 2.0, i to kao najjednostaviji pull-up hendler za pritisak na prekidač postavljen na tom portu. Napisana je u osnovnoj verziji samo radi demonstracije u ovom primeru. Bolje bi bilo da se switch komanda nalazi u main() delu, a ne u interapt hendleru, ali u ovom primeru to nema neki uticaj na samo izvršavanje.
 
-`//  MSP430FR2311 komunikacija sa Ti TLC5961  LED 8 kanalni sink drajver
+//  MSP430FR2311 komunikacija sa Ti TLC5961  LED 8 kanalni sink drajver
 //  konstante struje 3mA do 120 mA po kanalu
 //  Dva radna moda: normalni i specijalni (detekcija greške i promena intenziteta struje diode)
 //  Implementirane funkcije:
@@ -378,4 +378,5 @@ __interrupt void Port_2(void)
 
 __interrupt void UNUSED_HWI_ISR (void)
 {
-__no_operation();}`
+__no_operation();
+}
