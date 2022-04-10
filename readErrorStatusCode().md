@@ -1,6 +1,7 @@
 Funkcija za čitanje eventualne greške prilikom rada readErrorStatusCode().
 
-`int readErrorStatusCode (void) {
+`` C
+int readErrorStatusCode (void) {
 
     unsigned int i=8;
     unsigned int code=0x00;
@@ -52,4 +53,4 @@ Funkcija za čitanje eventualne greške prilikom rada readErrorStatusCode().
                   P1OUT ^= BIT5;                     // CLK
                   __delay_cycles(30);
              }
-    return(code);}`
+    return(code);}
