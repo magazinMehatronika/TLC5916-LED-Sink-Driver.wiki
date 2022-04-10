@@ -1,6 +1,6 @@
 Funkcija za čitanje eventualne greške prilikom rada readErrorStatusCode().
 
-`` C
+```C
 int readErrorStatusCode (void) {
 
     unsigned int i=8;
