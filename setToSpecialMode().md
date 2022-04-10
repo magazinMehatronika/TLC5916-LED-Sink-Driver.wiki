@@ -1,6 +1,6 @@
 U ovoj fukciji TLC5916 prelazi u specijalni mod u kome može izvršiti dve komande. Jedna je za podešavanje intenziteta sijanja LED kanala, koja se kodira po originalnom datašitu (http://www.ti.com/lit/gpn/TLC5916) – writeConfigurationCode(code).
 
-`
+```C
 void writeConfigurationCode (unsigned int code)   // writeConfigurationCode (code=CM|HC|CC0...CC5) function
 {
 
@@ -32,6 +32,7 @@ void writeConfigurationCode (unsigned int code)   // writeConfigurationCode (cod
         }
 
         P1OUT &= ~BIT1;                                  // LE deactive
-        __delay_cycles(30);}
+        __delay_cycles(30);
+}
 
-`
+
