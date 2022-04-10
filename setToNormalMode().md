@@ -1,5 +1,9 @@
 Ova funkcija prebacuje TLC5916 u normalni režim rada u kome se pozivanjem funckije setLED(code) kontroliše koji od 8 kanala je upaljen, a koji ugašen.
 
+Signali setToNormalMode():
+![setToNormalMode()](https://www.magazinmehatronika.com/wp-content/uploads/2020/04/setToNormalMode.png)
+
+
 ```C++
 void SetToNormalMode (void)
 {
