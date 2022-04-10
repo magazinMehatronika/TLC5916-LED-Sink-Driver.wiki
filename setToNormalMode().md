@@ -3,7 +3,6 @@ Ova funkcija prebacuje TLC5916 u normalni režim rada u kome se pozivanjem funck
 void SetToNormalMode (void)
 {
     P1OUT &= ~BIT5;                                     // CLK to Low
-
 // 1 clk
     P1OUT &= ~BIT1;                                    // LE deactive
     __delay_cycles(30);
