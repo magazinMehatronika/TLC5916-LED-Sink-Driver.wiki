@@ -2,3 +2,5 @@
 
 Interesatno rešenje kontrole intenziteta sijanja 8 LED kanala dato je u ovom primeru. Kao osnova korišćeno je TI TLC5916 kolo, 8-kanalni LED sink drajver konstantne struje u rasponu od 3 do 120 mA po kanalu.
 
+![](https://www.magazinmehatronika.com/wp-content/uploads/2020/04/koloTLC5916-2.png)
+
