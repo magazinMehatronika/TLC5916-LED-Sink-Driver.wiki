@@ -32,7 +32,6 @@ void writeConfigurationCode (unsigned int code)   // writeConfigurationCode (cod
         }
 
         P1OUT &= ~BIT1;                                  // LE deactive
-        __delay_cycles(30);
-}
-//
+        __delay_cycles(30);}
+
 `
